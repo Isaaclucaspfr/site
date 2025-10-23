@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping do Alho</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e9f8ee;
+      color: #2e2e2e;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #C8A2C8;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* Container da seção Visão com Flexbox */
+    .visao-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .visao-texto {
+      flex-grow: 1;
+    }
+
+    .visao-imagem {
+      max-width: 120px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      color: #C8A2C8;
+    }
+
+    ul {
+      list-style-type: square;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #C8A2C8;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Shopping do Alho</h1>
+    <p>“Do campo à sua mesa, o melhor alho em um só lugar.”</p>
+  </header>
+
+  <section>
+    <h2>Missão</h2>
+    <p>Conectar produtores, comerciantes e consumidores por meio de uma plataforma inovadora, promovendo a valorização do alho brasileiro, o comércio justo e o consumo sustentável.</p>
+
+    <h2>Visão</h2>
+    <div class="visao-container">
+      <div class="visao-texto">
+        <p>Ser referência nacional na comercialização e valorização do alho.</p>
+      </div>
+      <img src="https://via.placeholder.com/120" alt="Ícone representando a visão" class="visao-imagem">
+    </div>
+
+    <h2>Valores</h2>
+    <ul>
+      <li>Agir com ética, respeito ao meio ambiente e apoio ao produtor rural.</li>
+      <li>Pontualidade</li>
+      <li>Inovação</li>
+      <li>Compromisso com o cliente</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Shopping do Alho - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
